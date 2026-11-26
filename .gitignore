@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.claude/settings.local.json
+dados/
+*.xlsx
+.vscode/
+.DS_Store
+Thumbs.db
